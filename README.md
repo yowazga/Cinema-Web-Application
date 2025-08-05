@@ -189,14 +189,6 @@ To test the application:
 4. Test thoroughly
 5. Submit a pull request
 
-## 📄 License
-
-This project is part of the 42 School curriculum.
-
-## 👨‍💻 Author
-
-Created as part of the 42 School web development curriculum.
-
 ---
 
 **Note**: This application is designed for educational purposes and demonstrates modern Java web development practices using Servlets, JSP, and PostgreSQL. 
