@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+        version="4.0">
+
+  <display-name>Cinema App</display-name>
+
+    <listener>
+        <listener-class>fr.school42.cinema.listeners.AppContextListener</listener-class>
+    </listener>
+
+    <filter>
+      <filter-name>AuthFilter</filter-name>
+      <filter-class>fr.school42.cinema.filters.AuthFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>AuthFilter</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+  
+    <!-- SignUpServlet -->
+    <servlet>
+      <servlet-name>SignUpServlet</servlet-name>
+      <servlet-class>fr.school42.cinema.servlets.SignUpServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+      <servlet-name>SignUpServlet</servlet-name>
+      <url-pattern>/signUp</url-pattern>
+    </servlet-mapping>
+
+    <!-- SignInServlet -->
+    <servlet>
+      <servlet-name>SignInServlet</servlet-name>
+      <servlet-class>fr.school42.cinema.servlets.SignInServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+      <servlet-name>SignInServlet</servlet-name>
+      <url-pattern>/signIn</url-pattern>
+    </servlet-mapping>
+
+    <!-- LogoutServlet -->
+    <servlet>
+      <servlet-name>LogoutServlet</servlet-name>
+      <servlet-class>fr.school42.cinema.servlets.LogoutServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+      <servlet-name>LogoutServlet</servlet-name>
+      <url-pattern>/logout</url-pattern>
+    </servlet-mapping>
+    <!-- Profile Servlet -->
+    <servlet>
+      <servlet-name>Profile servlet</servlet-name>
+      <servlet-class>fr.school42.cinema.servlets.ProfileServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+      <servlet-name>Profile servlet</servlet-name>
+      <url-pattern>/profile</url-pattern>
+    </servlet-mapping>
+
+    <!-- Upload Servlet -->
+    <servlet>
+      <servlet-name>Upload servlet</servlet-name>
+      <servlet-class>fr.school42.cinema.servlets.ImageUploadServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+      <servlet-name>Upload servlet</servlet-name>
+      <url-pattern>/images</url-pattern>
+    </servlet-mapping>
+
+    <!-- Handles image retrieval (GET) -->
+    <servlet>
+      <servlet-name>ImageServlet</servlet-name>
+      <servlet-class>fr.school42.cinema.servlets.ImageServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+      <servlet-name>ImageServlet</servlet-name>
+      <url-pattern>/images/*</url-pattern>
+    </servlet-mapping>
+</web-app>
