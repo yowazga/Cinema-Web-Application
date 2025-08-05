@@ -1,0 +1,1 @@
+web: java -cp target/classes:$(find ~/.m2/repository -name '*.jar' | tr '\n' ':') fr.school42.cinema.EmbeddedTomcatServer 
